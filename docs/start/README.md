@@ -8,6 +8,11 @@ Fluid 是基于 Hexo 的一款 Material Design 风格的主题，由 [Fluid-dev]
 
 预览网站：[Fluid's blog](https://fluid.ist/)
 
+感谢赞助商
+<a href="https://www.lcayun.com/?utm_source=hexo_fluid&amp;utm_medium=referral&amp;utm_content=getting_started_cn" target="_blank" rel="sponsored noopener noreferrer">
+  <img src="https://cdn.jsdelivr.net/gh/fluid-dev/static@master/hexo-theme-fluid/lcayun.png" alt="莱卡云｜国内及境外多地区云服务器，BGP 多线、CN2 优化线路可选" style="display: block; width: 100%; height: auto;">
+</a>
+
 ## 安装主题
 
 ### 搭建 Hexo 博客

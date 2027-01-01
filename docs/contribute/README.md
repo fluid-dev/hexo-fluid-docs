@@ -1,25 +1,8 @@
 # 支持我们
 
-## 赞赏
+## 感谢赞助商
 
-如果你觉得这个项目有帮助，并愿意支持它的发展，可以通过以下方式支持我们的开源创作：
-
-<table>
-    <thead>
-        <tr>
-            <th align="center" style="width: 240px;">
-                <div>
-                    <img src="https://github.com/fluid-dev/static/blob/master/hexo-theme-fluid/sponsor.png?raw=true" height="200px" alt="微信赞赏码"><br>
-                    <sub>微信赞赏码</sub>
-                </div>
-            </th>
-        </tr>
-    </thead>
-</table>
-
-## 商业赞助
-
-我们正在**寻求商业赞助**，如果贵司想在本页显著位置展示广告位（每月 6K+ Views 定向流量曝光），或者有其他赞助形式，可将联系方式发送邮件至 zkqiang#126.com (#替换为@)。
+GitHub 仓库和中文手册合计月浏览量预估为 4K+。如果贵司希望在项目 README 或中文手册中展示广告，或者有其他赞助意向，欢迎发送邮件至 zkqiang#126.com（请将 # 替换为 @）。
 
 ## 贡献代码
 
